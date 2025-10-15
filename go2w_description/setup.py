@@ -1,7 +1,7 @@
 from setuptools import setup
 from glob import glob
 
-package_name = 'go2_description'
+package_name = 'go2w_description'
 
 setup(
     name=package_name,

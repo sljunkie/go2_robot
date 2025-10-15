@@ -13,7 +13,7 @@ from launch.substitutions import Command
 
 def generate_launch_description():
     # Get the launch directory
-    package_dir = get_package_share_directory('go2_description')
+    package_dir = get_package_share_directory('go2w_description')
 
     # Launch configuration variables specific to simulation
     rviz_config_file = LaunchConfiguration('rviz_config_file')
@@ -42,7 +42,7 @@ def generate_launch_description():
 
     declare_urdf_cmd = DeclareLaunchArgument(
         'urdf_file',
-        default_value=os.path.join(package_dir, 'urdf', 'go2_description.xacro'),
+        default_value=os.path.join(package_dir, 'urdf', 'go2w_description.xacro'),
         description='Name of the used URDF file')
 
     declare_xacro_cmd = DeclareLaunchArgument(

@@ -1,9 +1,9 @@
 <?xml version="1.0"?>
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
-  <name>go2_description</name>
+  <name>go2w_description</name>
   <version>1.0.0</version>
-  <description>conversion from https://github.com/unitreerobotics/unitree_ros/tree/master/robots/go2_description</description>
+  <description>conversion from https://github.com/unitreerobotics/unitree_ros/tree/master/robots/go2w_description</description>
   <maintainer email="lmello.009@gmail.com">Luis Henrique F. Cardoso de Mello</maintainer>
   <license>BSD-3</license>
 
